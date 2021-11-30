@@ -13,7 +13,7 @@ https://hp-api.herokuapp.com/
 * SCSS
   -  BEM
 
-## Our approach to coding JS
+## Our approach to JS coding 
 Airbnb JavaScript Style [LINK](https://github.com/airbnb/javascript)
 
 
