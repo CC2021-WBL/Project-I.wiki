@@ -57,3 +57,13 @@ eslint-config-airbnb-base@latest eslint@^7.32.0 || ^8.2.0 eslint-plugin-import@^
 
 Would you like to install them now with npm? 
 > Yes
+
+## HARRY POTTER COLORS
+* Gryffindor Red `#740001`
+* Gryffindor Gold `#D3A625`
+* Slytherin Green `#1A472A`
+* Slytherin Silver `#5D5D5D`
+* Hufflepuff Yellow `#FFD800`
+* Hufflepuff Black `#000000`
+* Ravenclaw Blue `#0E1A40`
+* Ravenclaw Bronze `#946B2D`
